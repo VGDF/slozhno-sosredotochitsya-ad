@@ -1,4 +1,41 @@
 /*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
+  Переменные проекта. Основная тема — тёмная (неоновая).
+  Светлая тема только переопределяет значения.
 */
+
+:root {
+  --font-family: 'IBM Plex mono', monospace;
+
+  --background-color: #000028;
+  --text-color: #e9d2f8;
+  --accent-color: #ff006e;
+  --link-color: #f9b4e7;
+  --title-color: #f103fe;
+  --decor-background-color: #ff006e;
+  --decor-text-color: #010013;
+  --button-border-color: #ff006e;
+  --button-hover-border-color: rgb(255 0 110 / 0.5);
+  --cover-image: url('../images/cover-image-dark.png');
+  --rec-display: block;
+
+  --page-padding: 1rem;
+  --section-gap: 6.25rem;
+  --cards-gap: 1.25rem;
+  --header-min-height: 41.6875rem;
+  --title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-padding: 1.4375rem;
+    --header-min-height: 64rem;
+    --title-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --page-padding: 1.25rem;
+    --header-min-height: 48rem;
+  }
+}
